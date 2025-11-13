@@ -1,0 +1,5 @@
+{
+  "name": "Ozonelife",
+  "description": "A web application for the Ozonelife clinic, allowing users to view services, products, and information about ozone therapy. It also includes an administrative panel to manage content and appointments.",
+  "requestFramePermissions": []
+}
